@@ -5,6 +5,7 @@ var is_full = false
 
 func _ready() -> void:
 	texture = default_texture
+	$Control/column_score.text = "0"
 
 func _process(_delta: float) -> void:
 	pass
@@ -26,3 +27,14 @@ func _on_area_2d_input_event(_viewport: Node, event: InputEvent, _shape_idx: int
 			$cell3.update_cell()
 			texture = default_texture
 			is_full = true
+		calculate_score()
+
+func calculate_score():
+	var values = [get_node("cell1/Control/cell_die").text, get_node("cell2/Control/cell_die").text, get_node("cell3/Control/cell_die").text]
+	var total = 0
+	for i in values:
+		if i == "":
+			total += 0
+		else:
+			total += int(i)
+	$Control/column_score.text = str(total)

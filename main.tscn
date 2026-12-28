@@ -20,29 +20,29 @@ texture = ExtResource("2_0xm2m")
 
 [node name="Control" type="Control" parent="background" unique_id=934311312]
 layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
+anchor_right = 0.11100001
 anchor_bottom = 1.0
-offset_left = -499.99997
+offset_left = -500.0
 offset_top = -500.0
-offset_right = -499.99997
+offset_right = -499.88885
 offset_bottom = -500.0
-grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
 [node name="die_result" type="Label" parent="background/Control" unique_id=1027876633]
 layout_mode = 1
-anchors_preset = 4
-anchor_top = 0.5
-anchor_bottom = 0.5
-offset_left = 13.888941
-offset_top = -104.93826
-offset_right = 118.0556
-offset_bottom = 92.59253
+anchors_preset = -1
+anchor_top = 0.395
+anchor_right = 1.0630001
+anchor_bottom = 0.59300005
+offset_left = 5.2452087e-05
+offset_top = 0.06173706
+offset_right = -6.9999924
+offset_bottom = -0.40753174
 grow_vertical = 2
 theme_override_font_sizes/font_size = 48
 text = "text"
+horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="column" type="Sprite2D" parent="." unique_id=2120619162]
@@ -164,6 +164,34 @@ theme_override_font_sizes/font_size = 48
 horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
+
+[node name="Control" type="Control" parent="column" unique_id=626626769]
+layout_mode = 3
+anchor_left = 0.002
+anchor_top = 1.0
+anchor_right = 0.998
+anchor_bottom = 1.166
+offset_left = -165.1395
+offset_top = -500.31555
+offset_right = -164.86057
+offset_bottom = -499.75403
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="column_score" type="Label" parent="column/Control" unique_id=1727866370]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.002
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0517578e-05
+offset_top = -0.33312306
+offset_right = 3.0517578e-05
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [connection signal="input_event" from="column/Area2D" to="column" method="_on_area_2d_input_event"]
 [connection signal="mouse_entered" from="column/Area2D" to="column" method="_on_area_2d_mouse_entered"]
