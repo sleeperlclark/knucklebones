@@ -1,6 +1,38 @@
 [gd_scene format=3 uid="uid://6672v3qplrxr"]
 
 [ext_resource type="Script" uid="uid://cvo1c2u82p7v7" path="res://main.gd" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://denisjlafkkay" path="res://background.png" id="2_0xm2m"]
 
 [node name="Node2D" type="Node2D" unique_id=1434359531]
 script = ExtResource("1_ig7tw")
+
+[node name="background" type="Sprite2D" parent="." unique_id=1453853872]
+position = Vector2(576, 324)
+scale = Vector2(1.1520001, 0.648)
+texture = ExtResource("2_0xm2m")
+
+[node name="Control" type="Control" parent="background" unique_id=934311312]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -500.0
+offset_top = -500.0
+offset_right = -500.0
+offset_bottom = -500.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="die_result" type="Label" parent="background/Control" unique_id=1027876633]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 13.888941
+offset_top = -104.93826
+offset_right = 118.0556
+offset_bottom = 92.59253
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+text = "text"
+vertical_alignment = 1
