@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d1icvxrqwygg0"
-path="res://.godot/imported/cell_hover.png-12a1cdf1d6a3b96bb929129ee0588991.ctex"
+uid="uid://eo6b3t7p7hta"
+path="res://.godot/imported/column_hover.png-f4ddb5d3f8747ccea779cbbe84dc0eab.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://cell_hover.png"
-dest_files=["res://.godot/imported/cell_hover.png-12a1cdf1d6a3b96bb929129ee0588991.ctex"]
+source_file="res://column_hover.png"
+dest_files=["res://.godot/imported/column_hover.png-f4ddb5d3f8747ccea779cbbe84dc0eab.ctex"]
 
 [params]
 
