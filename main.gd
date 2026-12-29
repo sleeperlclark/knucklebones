@@ -1,4 +1,5 @@
 extends Node
+var turn = "p1"
 
 func _ready() -> void:
 	roll_dice()
@@ -9,6 +10,10 @@ func roll_dice():
 	print(result)
 
 func _on_die_placed() -> void:
+	if turn == "p1":
+		turn = "p2"
+	else:
+		turn = "p1"
 	roll_dice()
 
 func _on_check_opposing_cells(grid, column, value: Variant) -> void:
