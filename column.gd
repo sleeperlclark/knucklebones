@@ -47,9 +47,25 @@ func calculate_score():
 		get_node("cell3/Control/cell_die").text
 	]
 	var total = 0
-	for i in values:
-		if i == "":
-			total += 0
-		else:
+	var mult = 1
+	var m_val = 0
+	for i in range(0, 2):
+		if values[i] == values[i+1] and int(values[i]) != 0:
+			mult += 1
+			m_val = int(values[i])
+	if values[0] == values [2] and int(values[0]) != 0:
+		mult += 1
+		m_val = int(values[0])
+	
+	if mult > 1:
+		print("(" + str(m_val) + " * " + str(mult) + ")" + " * " + str(mult))
+		var combo = m_val*mult
+		combo = combo*mult
+		total += combo
+		for i in values:
+			if i != str(m_val):
+				total += int(i)
+	else:
+		for i in values:
 			total += int(i)
 	$Control/column_score.text = str(total)
