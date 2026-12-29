@@ -21,5 +21,15 @@ func _on_check_opposing_cells(grid, column, value: Variant) -> void:
 		for i in opp_cells:
 			if i.text == value:
 				i.text = ""
-		#restack opposing column to reflect deletion
-		pass
+				get_node("Grid2/" + column.name).is_full = false
+	if grid.name == "Grid2":
+		var opp_cells = [
+			get_node("Grid/" + column.name + "/cell1/Control/cell_die"),
+			get_node("Grid/" + column.name + "/cell2/Control/cell_die"),
+			get_node("Grid/" + column.name + "/cell3/Control/cell_die"),
+			]
+		for i in opp_cells:
+			if i.text == value:
+				i.text = ""
+				if get_node("Grid/" + column.name).is_full:
+					get_node("Grid/" + column.name).is_full = false
