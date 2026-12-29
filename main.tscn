@@ -17,6 +17,7 @@ size = Vector2(280.00012, 979.99976)
 script = ExtResource("1_ig7tw")
 
 [node name="background" type="Sprite2D" parent="." unique_id=1453853872]
+visible = false
 position = Vector2(576, 324)
 scale = Vector2(1.1520001, 0.648)
 texture = ExtResource("2_0xm2m")
@@ -54,8 +55,8 @@ vertical_alignment = 1
 script = ExtResource("3_272bh")
 
 [node name="column1" type="Sprite2D" parent="Grid" unique_id=2120619162]
-position = Vector2(352, 320)
-scale = Vector2(0.48030305, 0.4803031)
+position = Vector2(479.8125, 492.0947)
+scale = Vector2(0.24128789, 0.21607573)
 texture = ExtResource("3_1bvp3")
 script = ExtResource("4_7mycd")
 
@@ -185,6 +186,7 @@ offset_right = -164.86057
 offset_bottom = -499.75403
 grow_horizontal = 2
 grow_vertical = 0
+metadata/_edit_use_anchors_ = true
 
 [node name="column_score" type="Label" parent="Grid/column1/Control" unique_id=1727866370]
 layout_mode = 1
@@ -200,10 +202,11 @@ grow_vertical = 2
 theme_override_font_sizes/font_size = 48
 horizontal_alignment = 1
 vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
 
 [node name="column2" type="Sprite2D" parent="Grid" unique_id=227225567]
-position = Vector2(576, 320)
-scale = Vector2(0.48030305, 0.4803031)
+position = Vector2(575.56256, 492.09473)
+scale = Vector2(0.24090926, 0.21618947)
 texture = ExtResource("3_1bvp3")
 script = ExtResource("4_7mycd")
 
@@ -352,8 +355,8 @@ vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="column3" type="Sprite2D" parent="Grid" unique_id=1392548204]
-position = Vector2(800.00006, 320)
-scale = Vector2(0.48030305, 0.4803031)
+position = Vector2(672.0625, 492.1326)
+scale = Vector2(0.24090928, 0.2160758)
 texture = ExtResource("3_1bvp3")
 script = ExtResource("4_7mycd")
 
@@ -501,6 +504,460 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
+[node name="Grid2" type="Node2D" parent="." unique_id=1272227695]
+position = Vector2(0, -368)
+script = ExtResource("3_272bh")
+
+[node name="column1" type="Sprite2D" parent="Grid2" unique_id=1863264121]
+position = Vector2(479.8125, 492.0947)
+scale = Vector2(0.24128789, 0.21607573)
+texture = ExtResource("3_1bvp3")
+script = ExtResource("4_7mycd")
+
+[node name="Area2D" type="Area2D" parent="Grid2/column1" unique_id=1796372292]
+position = Vector2(0, -333.123)
+scale = Vector2(0.95177996, 0.9517801)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Grid2/column1/Area2D" unique_id=764477876]
+position = Vector2(0, 349.99997)
+scale = Vector2(0.99999964, 1)
+shape = SubResource("RectangleShape2D_yhqjy")
+
+[node name="cell1" type="Sprite2D" parent="Grid2/column1" unique_id=811545373]
+position = Vector2(2.2888184e-05, 333.12296)
+scale = Vector2(0.95177996, 0.9517801)
+texture = ExtResource("4_lquwl")
+script = ExtResource("5_lquwl")
+
+[node name="Control" type="Control" parent="Grid2/column1/cell1" unique_id=372945967]
+layout_mode = 3
+anchor_left = 0.062000003
+anchor_top = 0.063
+anchor_right = 0.93700004
+anchor_bottom = 0.93700004
+offset_left = -139.86
+offset_top = -140.13998
+offset_right = -139.86002
+offset_bottom = -139.86003
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="cell_die" type="Label" parent="Grid2/column1/cell1/Control" unique_id=1658116047]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.7166138e-05
+offset_right = -1.5258789e-05
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="cell2" type="Sprite2D" parent="Grid2/column1" unique_id=1894265345]
+position = Vector2(2.2888184e-05, -3.0517578e-05)
+scale = Vector2(0.95177996, 0.9517801)
+texture = ExtResource("4_lquwl")
+script = ExtResource("5_lquwl")
+
+[node name="Control" type="Control" parent="Grid2/column1/cell2" unique_id=309149016]
+layout_mode = 3
+anchor_left = 0.062000003
+anchor_top = 0.063
+anchor_right = 0.93700004
+anchor_bottom = 0.93700004
+offset_left = -139.86
+offset_top = -140.13998
+offset_right = -139.86002
+offset_bottom = -139.86003
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="cell_die" type="Label" parent="Grid2/column1/cell2/Control" unique_id=854851174]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.7166138e-05
+offset_right = -1.5258789e-05
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="cell3" type="Sprite2D" parent="Grid2/column1" unique_id=1640147889]
+position = Vector2(2.2888184e-05, -333.12302)
+scale = Vector2(0.95177996, 0.9517801)
+texture = ExtResource("4_lquwl")
+script = ExtResource("5_lquwl")
+
+[node name="Control" type="Control" parent="Grid2/column1/cell3" unique_id=2121852687]
+layout_mode = 3
+anchor_left = 0.062000003
+anchor_top = 0.063
+anchor_right = 0.93700004
+anchor_bottom = 0.93700004
+offset_left = -139.86
+offset_top = -140.13998
+offset_right = -139.86002
+offset_bottom = -139.86003
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="cell_die" type="Label" parent="Grid2/column1/cell3/Control" unique_id=1767822137]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.7166138e-05
+offset_right = -1.5258789e-05
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Control" type="Control" parent="Grid2/column1" unique_id=521094467]
+layout_mode = 3
+anchor_left = 0.002
+anchor_top = 1.0
+anchor_right = 0.998
+anchor_bottom = 1.166
+offset_left = -165.1395
+offset_top = -500.31555
+offset_right = -164.86057
+offset_bottom = -499.75403
+grow_horizontal = 2
+grow_vertical = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="column_score" type="Label" parent="Grid2/column1/Control" unique_id=1535567610]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.002
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0517578e-05
+offset_top = -0.33312306
+offset_right = 3.0517578e-05
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="column2" type="Sprite2D" parent="Grid2" unique_id=287340334]
+position = Vector2(575.56256, 492.09473)
+scale = Vector2(0.24090926, 0.21618947)
+texture = ExtResource("3_1bvp3")
+script = ExtResource("4_7mycd")
+
+[node name="Area2D" type="Area2D" parent="Grid2/column2" unique_id=534120233]
+position = Vector2(0, -333.123)
+scale = Vector2(0.95177996, 0.9517801)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Grid2/column2/Area2D" unique_id=537123791]
+position = Vector2(0, 349.99997)
+scale = Vector2(0.99999964, 1)
+shape = SubResource("RectangleShape2D_yhqjy")
+
+[node name="cell1" type="Sprite2D" parent="Grid2/column2" unique_id=907648129]
+position = Vector2(2.2888184e-05, 333.12296)
+scale = Vector2(0.95177996, 0.9517801)
+texture = ExtResource("4_lquwl")
+script = ExtResource("5_lquwl")
+
+[node name="Control" type="Control" parent="Grid2/column2/cell1" unique_id=303875992]
+layout_mode = 3
+anchor_left = 0.062000003
+anchor_top = 0.063
+anchor_right = 0.93700004
+anchor_bottom = 0.93700004
+offset_left = -139.86
+offset_top = -140.13998
+offset_right = -139.86002
+offset_bottom = -139.86003
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="cell_die" type="Label" parent="Grid2/column2/cell1/Control" unique_id=1273205393]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.7166138e-05
+offset_right = -1.5258789e-05
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="cell2" type="Sprite2D" parent="Grid2/column2" unique_id=2127070984]
+position = Vector2(2.2888184e-05, -3.0517578e-05)
+scale = Vector2(0.95177996, 0.9517801)
+texture = ExtResource("4_lquwl")
+script = ExtResource("5_lquwl")
+
+[node name="Control" type="Control" parent="Grid2/column2/cell2" unique_id=814268742]
+layout_mode = 3
+anchor_left = 0.062000003
+anchor_top = 0.063
+anchor_right = 0.93700004
+anchor_bottom = 0.93700004
+offset_left = -139.86
+offset_top = -140.13998
+offset_right = -139.86002
+offset_bottom = -139.86003
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="cell_die" type="Label" parent="Grid2/column2/cell2/Control" unique_id=390005280]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.7166138e-05
+offset_right = -1.5258789e-05
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="cell3" type="Sprite2D" parent="Grid2/column2" unique_id=53038795]
+position = Vector2(2.2888184e-05, -333.12302)
+scale = Vector2(0.95177996, 0.9517801)
+texture = ExtResource("4_lquwl")
+script = ExtResource("5_lquwl")
+
+[node name="Control" type="Control" parent="Grid2/column2/cell3" unique_id=345956169]
+layout_mode = 3
+anchor_left = 0.062000003
+anchor_top = 0.063
+anchor_right = 0.93700004
+anchor_bottom = 0.93700004
+offset_left = -139.86
+offset_top = -140.13998
+offset_right = -139.86002
+offset_bottom = -139.86003
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="cell_die" type="Label" parent="Grid2/column2/cell3/Control" unique_id=1218974554]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.7166138e-05
+offset_right = -1.5258789e-05
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Control" type="Control" parent="Grid2/column2" unique_id=692613959]
+layout_mode = 3
+anchor_left = 0.002
+anchor_top = 1.0
+anchor_right = 0.998
+anchor_bottom = 1.166
+offset_left = -165.1395
+offset_top = -500.31555
+offset_right = -164.86057
+offset_bottom = -499.75403
+grow_horizontal = 2
+grow_vertical = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="column_score" type="Label" parent="Grid2/column2/Control" unique_id=1475032262]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.002
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0517578e-05
+offset_top = -0.33312306
+offset_right = 3.0517578e-05
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="column3" type="Sprite2D" parent="Grid2" unique_id=1557852013]
+position = Vector2(672.0625, 492.1326)
+scale = Vector2(0.24090928, 0.2160758)
+texture = ExtResource("3_1bvp3")
+script = ExtResource("4_7mycd")
+
+[node name="Area2D" type="Area2D" parent="Grid2/column3" unique_id=760595237]
+position = Vector2(0, -333.123)
+scale = Vector2(0.95177996, 0.9517801)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Grid2/column3/Area2D" unique_id=901787277]
+position = Vector2(0, 349.99997)
+scale = Vector2(0.99999964, 1)
+shape = SubResource("RectangleShape2D_yhqjy")
+
+[node name="cell1" type="Sprite2D" parent="Grid2/column3" unique_id=285849658]
+position = Vector2(2.2888184e-05, 333.12296)
+scale = Vector2(0.95177996, 0.9517801)
+texture = ExtResource("4_lquwl")
+script = ExtResource("5_lquwl")
+
+[node name="Control" type="Control" parent="Grid2/column3/cell1" unique_id=1667652670]
+layout_mode = 3
+anchor_left = 0.062000003
+anchor_top = 0.063
+anchor_right = 0.93700004
+anchor_bottom = 0.93700004
+offset_left = -139.86
+offset_top = -140.13998
+offset_right = -139.86002
+offset_bottom = -139.86003
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="cell_die" type="Label" parent="Grid2/column3/cell1/Control" unique_id=1992224941]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.7166138e-05
+offset_right = -1.5258789e-05
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="cell2" type="Sprite2D" parent="Grid2/column3" unique_id=1932837442]
+position = Vector2(2.2888184e-05, -3.0517578e-05)
+scale = Vector2(0.95177996, 0.9517801)
+texture = ExtResource("4_lquwl")
+script = ExtResource("5_lquwl")
+
+[node name="Control" type="Control" parent="Grid2/column3/cell2" unique_id=824058560]
+layout_mode = 3
+anchor_left = 0.062000003
+anchor_top = 0.063
+anchor_right = 0.93700004
+anchor_bottom = 0.93700004
+offset_left = -139.86
+offset_top = -140.13998
+offset_right = -139.86002
+offset_bottom = -139.86003
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="cell_die" type="Label" parent="Grid2/column3/cell2/Control" unique_id=1038574645]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.7166138e-05
+offset_right = -1.5258789e-05
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="cell3" type="Sprite2D" parent="Grid2/column3" unique_id=1454913828]
+position = Vector2(2.2888184e-05, -333.12302)
+scale = Vector2(0.95177996, 0.9517801)
+texture = ExtResource("4_lquwl")
+script = ExtResource("5_lquwl")
+
+[node name="Control" type="Control" parent="Grid2/column3/cell3" unique_id=1806986707]
+layout_mode = 3
+anchor_left = 0.062000003
+anchor_top = 0.063
+anchor_right = 0.93700004
+anchor_bottom = 0.93700004
+offset_left = -139.86
+offset_top = -140.13998
+offset_right = -139.86002
+offset_bottom = -139.86003
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="cell_die" type="Label" parent="Grid2/column3/cell3/Control" unique_id=1850732256]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.7166138e-05
+offset_right = -1.5258789e-05
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Control" type="Control" parent="Grid2/column3" unique_id=916073931]
+layout_mode = 3
+anchor_left = 0.002
+anchor_top = 1.0
+anchor_right = 0.998
+anchor_bottom = 1.166
+offset_left = -165.1395
+offset_top = -500.31555
+offset_right = -164.86057
+offset_bottom = -499.75403
+grow_horizontal = 2
+grow_vertical = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="column_score" type="Label" parent="Grid2/column3/Control" unique_id=1920708717]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.002
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0517578e-05
+offset_top = -0.33312306
+offset_right = 3.0517578e-05
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
 [node name="WinBackground" type="Sprite2D" parent="." unique_id=553245649]
 visible = false
 position = Vector2(576, 319)
@@ -554,3 +1011,28 @@ vertical_alignment = 1
 [connection signal="input_event" from="Grid/column3/Area2D" to="Grid/column3" method="_on_area_2d_input_event"]
 [connection signal="mouse_entered" from="Grid/column3/Area2D" to="Grid/column3" method="_on_area_2d_mouse_entered"]
 [connection signal="mouse_exited" from="Grid/column3/Area2D" to="Grid/column3" method="_on_area_2d_mouse_exited"]
+[connection signal="die_placed" from="Grid/column3/cell1" to="." method="_on_die_placed"]
+[connection signal="die_placed" from="Grid/column3/cell2" to="." method="_on_die_placed"]
+[connection signal="die_placed" from="Grid/column3/cell3" to="." method="_on_die_placed"]
+[connection signal="game_complete" from="Grid2" to="WinBackground" method="_on_grid_game_complete"]
+[connection signal="check_fullness" from="Grid2/column1" to="Grid2" method="_on_column_check_fullness"]
+[connection signal="input_event" from="Grid2/column1/Area2D" to="Grid2/column1" method="_on_area_2d_input_event"]
+[connection signal="mouse_entered" from="Grid2/column1/Area2D" to="Grid2/column1" method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Grid2/column1/Area2D" to="Grid2/column1" method="_on_area_2d_mouse_exited"]
+[connection signal="die_placed" from="Grid2/column1/cell1" to="." method="_on_die_placed"]
+[connection signal="die_placed" from="Grid2/column1/cell2" to="." method="_on_die_placed"]
+[connection signal="die_placed" from="Grid2/column1/cell3" to="." method="_on_die_placed"]
+[connection signal="check_fullness" from="Grid2/column2" to="Grid2" method="_on_column_check_fullness"]
+[connection signal="input_event" from="Grid2/column2/Area2D" to="Grid2/column2" method="_on_area_2d_input_event"]
+[connection signal="mouse_entered" from="Grid2/column2/Area2D" to="Grid2/column2" method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Grid2/column2/Area2D" to="Grid2/column2" method="_on_area_2d_mouse_exited"]
+[connection signal="die_placed" from="Grid2/column2/cell1" to="." method="_on_die_placed"]
+[connection signal="die_placed" from="Grid2/column2/cell2" to="." method="_on_die_placed"]
+[connection signal="die_placed" from="Grid2/column2/cell3" to="." method="_on_die_placed"]
+[connection signal="check_fullness" from="Grid2/column3" to="Grid2" method="_on_column_check_fullness"]
+[connection signal="input_event" from="Grid2/column3/Area2D" to="Grid2/column3" method="_on_area_2d_input_event"]
+[connection signal="mouse_entered" from="Grid2/column3/Area2D" to="Grid2/column3" method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Grid2/column3/Area2D" to="Grid2/column3" method="_on_area_2d_mouse_exited"]
+[connection signal="die_placed" from="Grid2/column3/cell1" to="." method="_on_die_placed"]
+[connection signal="die_placed" from="Grid2/column3/cell2" to="." method="_on_die_placed"]
+[connection signal="die_placed" from="Grid2/column3/cell3" to="." method="_on_die_placed"]
