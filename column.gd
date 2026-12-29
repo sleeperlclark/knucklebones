@@ -1,6 +1,6 @@
 extends Sprite2D
 signal check_fullness()
-signal check_opposing_cells(grid, value)
+signal check_opposing_cells(grid, column, value)
 var default_texture = load("res://column.png")
 var hover_texture = load("res://column_hover.png")
 var is_full = false
@@ -32,7 +32,7 @@ func _on_area_2d_input_event(_viewport: Node, event: InputEvent, _shape_idx: int
 
 func change_cells(current_cell, value):
 	current_cell.update_cell(value)
-	check_opposing_cells.emit(get_parent(), value)
+	check_opposing_cells.emit(get_parent(), current_cell.get_parent(), value)
 
 func calculate_score():
 	var values = [

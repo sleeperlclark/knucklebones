@@ -11,8 +11,15 @@ func roll_dice():
 func _on_die_placed() -> void:
 	roll_dice()
 
-func _on_check_opposing_cells(grid, value: Variant) -> void:
+func _on_check_opposing_cells(grid, column, value: Variant) -> void:
 	if grid.name == "Grid":
-		print("opposing grid: p2")
-	else:
-		print("opposing grid: p1")
+		var opp_cells = [
+			get_node("Grid2/" + column.name + "/cell1/Control/cell_die"),
+			get_node("Grid2/" + column.name + "/cell2/Control/cell_die"),
+			get_node("Grid2/" + column.name + "/cell3/Control/cell_die"),
+			]
+		for i in opp_cells:
+			if i.text == value:
+				i.text = ""
+		#restack opposing column to reflect deletion
+		pass
