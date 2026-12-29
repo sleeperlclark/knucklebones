@@ -12,24 +12,19 @@ func _on_die_placed() -> void:
 	roll_dice()
 
 func _on_check_opposing_cells(grid, column, value: Variant) -> void:
+	var opp_grid
 	if grid.name == "Grid":
-		var opp_cells = [
-			get_node("Grid2/" + column.name + "/cell1/Control/cell_die"),
-			get_node("Grid2/" + column.name + "/cell2/Control/cell_die"),
-			get_node("Grid2/" + column.name + "/cell3/Control/cell_die"),
-			]
-		for i in opp_cells:
-			if i.text == value:
-				i.text = ""
-				get_node("Grid2/" + column.name).is_full = false
-	if grid.name == "Grid2":
-		var opp_cells = [
-			get_node("Grid/" + column.name + "/cell1/Control/cell_die"),
-			get_node("Grid/" + column.name + "/cell2/Control/cell_die"),
-			get_node("Grid/" + column.name + "/cell3/Control/cell_die"),
-			]
-		for i in opp_cells:
-			if i.text == value:
-				i.text = ""
-				if get_node("Grid/" + column.name).is_full:
-					get_node("Grid/" + column.name).is_full = false
+		opp_grid = get_node("Grid2")
+	else:
+		opp_grid = get_node("Grid")
+	
+	var opp_cells = [
+		get_node(opp_grid.name + "/" + column.name + "/cell1/Control/cell_die"),
+		get_node(opp_grid.name + "/" + column.name + "/cell2/Control/cell_die"),
+		get_node(opp_grid.name + "/" + column.name + "/cell3/Control/cell_die"),
+		]
+	for i in opp_cells:
+		if i.text == value:
+			i.text = ""
+			if get_node(opp_grid.name + "/" + column.name).is_full:
+				get_node(opp_grid.name + "/" + column.name).is_full = false
