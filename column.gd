@@ -39,7 +39,7 @@ func calculate_score():
 		get_node("cell1/Control/cell_die").text,
 		get_node("cell2/Control/cell_die").text,
 		get_node("cell3/Control/cell_die").text
-		]
+	]
 	var total = 0
 	for i in values:
 		if i == "":

@@ -28,3 +28,12 @@ func _on_check_opposing_cells(grid, column, value: Variant) -> void:
 			i.text = ""
 			if get_node(opp_grid.name + "/" + column.name).is_full:
 				get_node(opp_grid.name + "/" + column.name).is_full = false
+	
+	restack_column(opp_cells)
+	get_node(opp_grid.name + "/" + column.name).calculate_score()
+
+func restack_column(cells):
+	for i in range(0, 2):
+		if cells[i].text == "":
+			cells[i].text = cells[i+1].text
+			cells[i+1].text = ""
