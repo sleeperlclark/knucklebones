@@ -20,18 +20,19 @@ func _on_area_2d_input_event(_viewport: Node, event: InputEvent, _shape_idx: int
 	if event.is_action_pressed("left_click") and not is_full:
 		var value = $"../../background/Control/die_result".text
 		if $cell1/Control/cell_die.text == "":
-			$cell1.update_cell(value)
-			check_opposing_cells.emit(get_parent(), value)
+			change_cells(get_node("cell1"), value)
 		elif $cell2/Control/cell_die.text == "":
-			$cell2.update_cell(value)
-			check_opposing_cells.emit(get_parent(), value)
+			change_cells(get_node("cell2"), value)
 		else:
-			$cell3.update_cell(value)
-			check_opposing_cells.emit(get_parent(), value)
+			change_cells(get_node("cell3"), value)
 			texture = default_texture
 			is_full = true
 		calculate_score()
 		check_fullness.emit()
+
+func change_cells(current_cell, value):
+	current_cell.update_cell(value)
+	check_opposing_cells.emit(get_parent(), value)
 
 func calculate_score():
 	var values = [

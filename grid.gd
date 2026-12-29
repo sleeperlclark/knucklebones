@@ -29,5 +29,5 @@ func _on_column_check_fullness() -> void:
 			end_score = p2_score
 		else:
 			winner = "TIE: "
-			end_score = 0
+			end_score = p1_score
 		game_complete.emit(winner, end_score)

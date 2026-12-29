@@ -17,7 +17,6 @@ size = Vector2(280.00012, 979.99976)
 script = ExtResource("1_ig7tw")
 
 [node name="background" type="Sprite2D" parent="." unique_id=1453853872]
-visible = false
 position = Vector2(576, 324)
 scale = Vector2(1.1520001, 0.648)
 texture = ExtResource("2_0xm2m")
