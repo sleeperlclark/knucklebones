@@ -6,6 +6,6 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	pass
 
-func _on_grid_game_complete(end_score) -> void:
-	$Control/Label.text = str(end_score)
+func _on_grid_game_complete(winner, end_score) -> void:
+	$Control/Label.text = winner + str(end_score)
 	visible = true

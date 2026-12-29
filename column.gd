@@ -1,5 +1,5 @@
 extends Sprite2D
-signal check_fullness
+signal check_fullness()
 var default_texture = load("res://column.png")
 var hover_texture = load("res://column_hover.png")
 var is_full = false
@@ -29,7 +29,7 @@ func _on_area_2d_input_event(_viewport: Node, event: InputEvent, _shape_idx: int
 			texture = default_texture
 			is_full = true
 		calculate_score()
-		emit_signal("check_fullness")
+		check_fullness.emit()
 
 func calculate_score():
 	var values = [get_node("cell1/Control/cell_die").text, get_node("cell2/Control/cell_die").text, get_node("cell3/Control/cell_die").text]
