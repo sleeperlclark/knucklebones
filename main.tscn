@@ -11,14 +11,14 @@
 [ext_resource type="Script" uid="uid://biq4thblvqdct" path="res://win.gd" id="9_kek77"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yhqjy"]
-size = Vector2(280.00012, 979.99976)
+size = Vector2(348.3517, 1050.2947)
 
 [node name="Node2D" type="Node2D" unique_id=1434359531]
 script = ExtResource("1_ig7tw")
 
 [node name="background" type="Sprite2D" parent="." unique_id=1453853872]
-position = Vector2(576, 324)
-scale = Vector2(1.1520001, 0.648)
+position = Vector2(200, 324)
+scale = Vector2(0.4, 0.648)
 texture = ExtResource("2_0xm2m")
 
 [node name="Control" type="Control" parent="background" unique_id=934311312]
@@ -37,24 +37,23 @@ mouse_filter = 2
 [node name="die_result" type="Label" parent="background/Control" unique_id=1027876633]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.014
-anchor_top = 0.395
+anchor_top = 0.38300002
 anchor_right = 1.0
 anchor_bottom = 0.59300005
-offset_left = -0.111058235
-offset_top = 0.06173706
+offset_top = 73.79007
 offset_right = -6.1035156e-05
-offset_bottom = -0.40753174
+offset_bottom = -86.20996
 grow_vertical = 2
-theme_override_font_sizes/font_size = 36
+theme_override_font_sizes/font_size = 48
 text = "text"
+horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Grid" type="Node2D" parent="." unique_id=462505868]
 script = ExtResource("3_272bh")
 
 [node name="column1" type="Sprite2D" parent="Grid" unique_id=2120619162]
-position = Vector2(479.8125, 492.0947)
+position = Vector2(104, 492.00003)
 scale = Vector2(0.24128789, 0.21607573)
 texture = ExtResource("3_1bvp3")
 script = ExtResource("4_7mycd")
@@ -62,11 +61,13 @@ script = ExtResource("4_7mycd")
 [node name="Area2D" type="Area2D" parent="Grid/column1" unique_id=168322282]
 position = Vector2(0, -333.123)
 scale = Vector2(0.95177996, 0.9517801)
+metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Grid/column1/Area2D" unique_id=251073905]
 position = Vector2(0, 349.99997)
 scale = Vector2(0.99999964, 1)
 shape = SubResource("RectangleShape2D_yhqjy")
+metadata/_edit_lock_ = true
 
 [node name="cell1" type="Sprite2D" parent="Grid/column1" unique_id=567113225]
 position = Vector2(2.2888184e-05, 333.12296)
@@ -204,7 +205,7 @@ vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="column2" type="Sprite2D" parent="Grid" unique_id=227225567]
-position = Vector2(575.56256, 492.09473)
+position = Vector2(200, 492.00003)
 scale = Vector2(0.24090926, 0.21618947)
 texture = ExtResource("3_1bvp3")
 script = ExtResource("4_7mycd")
@@ -212,11 +213,13 @@ script = ExtResource("4_7mycd")
 [node name="Area2D" type="Area2D" parent="Grid/column2" unique_id=1882787839]
 position = Vector2(0, -333.123)
 scale = Vector2(0.95177996, 0.9517801)
+metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Grid/column2/Area2D" unique_id=186227222]
 position = Vector2(0, 349.99997)
 scale = Vector2(0.99999964, 1)
 shape = SubResource("RectangleShape2D_yhqjy")
+metadata/_edit_lock_ = true
 
 [node name="cell1" type="Sprite2D" parent="Grid/column2" unique_id=2044294682]
 position = Vector2(2.2888184e-05, 333.12296)
@@ -354,7 +357,7 @@ vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="column3" type="Sprite2D" parent="Grid" unique_id=1392548204]
-position = Vector2(672.0625, 492.1326)
+position = Vector2(295.99997, 491.99994)
 scale = Vector2(0.24090928, 0.2160758)
 texture = ExtResource("3_1bvp3")
 script = ExtResource("4_7mycd")
@@ -362,11 +365,13 @@ script = ExtResource("4_7mycd")
 [node name="Area2D" type="Area2D" parent="Grid/column3" unique_id=427838865]
 position = Vector2(0, -333.123)
 scale = Vector2(0.95177996, 0.9517801)
+metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Grid/column3/Area2D" unique_id=1121969996]
 position = Vector2(0, 349.99997)
 scale = Vector2(0.99999964, 1)
 shape = SubResource("RectangleShape2D_yhqjy")
+metadata/_edit_lock_ = true
 
 [node name="cell1" type="Sprite2D" parent="Grid/column3" unique_id=981616357]
 position = Vector2(2.2888184e-05, 333.12296)
@@ -508,7 +513,7 @@ position = Vector2(0, -368)
 script = ExtResource("3_272bh")
 
 [node name="column1" type="Sprite2D" parent="Grid2" unique_id=1863264121]
-position = Vector2(479.8125, 492.0947)
+position = Vector2(104, 492.00003)
 scale = Vector2(0.24128789, 0.21607573)
 texture = ExtResource("3_1bvp3")
 script = ExtResource("4_7mycd")
@@ -516,11 +521,13 @@ script = ExtResource("4_7mycd")
 [node name="Area2D" type="Area2D" parent="Grid2/column1" unique_id=1796372292]
 position = Vector2(0, -333.123)
 scale = Vector2(0.95177996, 0.9517801)
+metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Grid2/column1/Area2D" unique_id=764477876]
-position = Vector2(0, 349.99997)
+position = Vector2(0.81689453, 349.5395)
 scale = Vector2(0.99999964, 1)
 shape = SubResource("RectangleShape2D_yhqjy")
+metadata/_edit_lock_ = true
 
 [node name="cell1" type="Sprite2D" parent="Grid2/column1" unique_id=811545373]
 position = Vector2(2.2888184e-05, 333.12296)
@@ -658,7 +665,7 @@ vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="column2" type="Sprite2D" parent="Grid2" unique_id=287340334]
-position = Vector2(575.56256, 492.09473)
+position = Vector2(200, 492.00003)
 scale = Vector2(0.24090926, 0.21618947)
 texture = ExtResource("3_1bvp3")
 script = ExtResource("4_7mycd")
@@ -666,11 +673,13 @@ script = ExtResource("4_7mycd")
 [node name="Area2D" type="Area2D" parent="Grid2/column2" unique_id=534120233]
 position = Vector2(0, -333.123)
 scale = Vector2(0.95177996, 0.9517801)
+metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Grid2/column2/Area2D" unique_id=537123791]
 position = Vector2(0, 349.99997)
 scale = Vector2(0.99999964, 1)
 shape = SubResource("RectangleShape2D_yhqjy")
+metadata/_edit_lock_ = true
 
 [node name="cell1" type="Sprite2D" parent="Grid2/column2" unique_id=907648129]
 position = Vector2(2.2888184e-05, 333.12296)
@@ -808,7 +817,7 @@ vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="column3" type="Sprite2D" parent="Grid2" unique_id=1557852013]
-position = Vector2(672.0625, 492.1326)
+position = Vector2(295.99997, 491.99994)
 scale = Vector2(0.24090928, 0.2160758)
 texture = ExtResource("3_1bvp3")
 script = ExtResource("4_7mycd")
@@ -816,11 +825,13 @@ script = ExtResource("4_7mycd")
 [node name="Area2D" type="Area2D" parent="Grid2/column3" unique_id=760595237]
 position = Vector2(0, -333.123)
 scale = Vector2(0.95177996, 0.9517801)
+metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Grid2/column3/Area2D" unique_id=901787277]
 position = Vector2(0, 349.99997)
 scale = Vector2(0.99999964, 1)
 shape = SubResource("RectangleShape2D_yhqjy")
+metadata/_edit_lock_ = true
 
 [node name="cell1" type="Sprite2D" parent="Grid2/column3" unique_id=285849658]
 position = Vector2(2.2888184e-05, 333.12296)
@@ -958,9 +969,8 @@ vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="WinBackground" type="Sprite2D" parent="." unique_id=553245649]
-visible = false
-position = Vector2(576, 319)
-scale = Vector2(1.1520001, 0.98888886)
+position = Vector2(199.99997, 320)
+scale = Vector2(0.39999998, 0.7111111)
 texture = ExtResource("8_5vw27")
 script = ExtResource("9_kek77")
 
@@ -987,7 +997,7 @@ offset_left = -0.4444275
 offset_right = 0.444458
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_font_sizes/font_size = 36
+theme_override_font_sizes/font_size = 48
 horizontal_alignment = 1
 vertical_alignment = 1
 
