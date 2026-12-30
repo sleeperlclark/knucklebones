@@ -53,7 +53,7 @@ func calculate_score():
 		if values[i] == values[i+1] and int(values[i]) != 0:
 			mult += 1
 			m_val = int(values[i])
-	if values[0] == values [2] and int(values[0]) != 0:
+	if values[0] == values [2] and mult == 1 and int(values[0]) != 0:
 		mult += 1
 		m_val = int(values[0])
 	
