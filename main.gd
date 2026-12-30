@@ -7,7 +7,6 @@ func _ready() -> void:
 func roll_dice():
 	var result = randi_range(1, 6)
 	$background/Control/die_result.text = str(result)
-	print(result)
 
 func _on_die_placed() -> void:
 	if turn == "p1":
@@ -42,3 +41,24 @@ func restack_column(cells):
 		if cells[i].text == "":
 			cells[i].text = cells[i+1].text
 			cells[i+1].text = ""
+
+func _on_restart() -> void:
+	$WinBackground._ready()
+	$Grid2.p1_score = 0
+	$Grid2.p2_score = 0
+	for i in $Grid2.get_children():
+		i._ready()
+		i.is_full = false
+		for j in i.get_children():
+			if j.has_method("_ready"):
+				j._ready()
+	$Grid.p1_score = 0
+	$Grid.p2_score = 0
+	for i in $Grid.get_children():
+		i._ready()
+		i.is_full = false
+		for j in i.get_children():
+			if j.has_method("_ready"):
+				j._ready()
+	turn = "p1"
+	_ready()

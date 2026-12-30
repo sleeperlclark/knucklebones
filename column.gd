@@ -58,7 +58,6 @@ func calculate_score():
 		m_val = int(values[0])
 	
 	if mult > 1:
-		print("(" + str(m_val) + " * " + str(mult) + ")" + " * " + str(mult))
 		var combo = m_val*mult
 		combo = combo*mult
 		total += combo
