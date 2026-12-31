@@ -25,9 +25,9 @@ func _on_area_2d_input_event(_viewport: Node, event: InputEvent, _shape_idx: int
 		var grid = get_grid()
 		if (grid == "Grid" and $"../..".turn == "p1") or (grid == "Grid2" and $"../..".turn == "p2"):
 			var value = str($"../..".result)
-			if $cell1/Control/cell_die.text == "":
+			if $cell1.cell_value == "":
 				change_cells(get_node("cell1"), value)
-			elif $cell2/Control/cell_die.text == "":
+			elif $cell2.cell_value == "":
 				change_cells(get_node("cell2"), value)
 			else:
 				change_cells(get_node("cell3"), value)
@@ -42,9 +42,9 @@ func change_cells(current_cell, value):
 
 func calculate_score():
 	var values = [
-		get_node("cell1/Control/cell_die").text,
-		get_node("cell2/Control/cell_die").text,
-		get_node("cell3/Control/cell_die").text
+		get_node("cell1").cell_value,
+		get_node("cell2").cell_value,
+		get_node("cell3").cell_value
 	]
 	var total = 0
 	var mult = 1

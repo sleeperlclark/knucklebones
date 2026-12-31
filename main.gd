@@ -32,24 +32,30 @@ func _on_check_opposing_cells(grid, column, value: Variant) -> void:
 		opp_grid = get_node("Grid")
 	
 	var opp_cells = [
-		get_node(opp_grid.name + "/" + column.name + "/cell1/Control/cell_die"),
-		get_node(opp_grid.name + "/" + column.name + "/cell2/Control/cell_die"),
-		get_node(opp_grid.name + "/" + column.name + "/cell3/Control/cell_die"),
+		get_node(opp_grid.name + "/" + column.name + "/cell1"),
+		get_node(opp_grid.name + "/" + column.name + "/cell2"),
+		get_node(opp_grid.name + "/" + column.name + "/cell3"),
 		]
 	for i in opp_cells:
-		if i.text == value:
-			i.text = ""
+		if i.cell_value == value:
+			i.cell_value = ""
 			if get_node(opp_grid.name + "/" + column.name).is_full:
 				get_node(opp_grid.name + "/" + column.name).is_full = false
 	
-	restack_column(opp_cells)
+	restack_column(opp_grid, column, opp_cells)
 	get_node(opp_grid.name + "/" + column.name).calculate_score()
 
-func restack_column(cells):
+func restack_column(opp_grid, column, cells):
 	for i in range(0, 2):
-		if cells[i].text == "":
-			cells[i].text = cells[i+1].text
-			cells[i+1].text = ""
+		if cells[i].cell_value == "":
+			cells[i].cell_value = cells[i+1].cell_value
+			if cells[i+1].cell_value != "":
+				cells[i].update_die(cells[i+1].cell_value)
+			else:
+				get_node(opp_grid.name + "/" + column.name + "/" + cells[i].name + "/" + "cell_die").texture = null
+			cells[i+1].cell_value = ""
+			get_node(opp_grid.name + "/" + column.name + "/" + cells[i+1].name + "/" + "cell_die").texture = null
+	
 
 func _on_restart() -> void:
 	$WinBackground._ready()

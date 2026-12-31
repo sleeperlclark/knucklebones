@@ -52,34 +52,10 @@ scale = Vector2(0.95177996, 0.9517801)
 texture = ExtResource("4_lquwl")
 script = ExtResource("5_lquwl")
 
-[node name="Control" type="Control" parent="Grid/column1/cell1" unique_id=1408530173]
-layout_mode = 3
-anchor_left = 0.062000003
-anchor_top = 0.063
-anchor_right = 0.93700004
-anchor_bottom = 0.93700004
-offset_left = -139.86
-offset_top = -140.13998
-offset_right = -139.86002
-offset_bottom = -139.86003
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-metadata/_edit_use_anchors_ = true
-
-[node name="cell_die" type="Label" parent="Grid/column1/cell1/Control" unique_id=1116547795]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -1.7166138e-05
-offset_right = -1.5258789e-05
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 48
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+[node name="cell_die" type="Sprite2D" parent="Grid/column1/cell1" unique_id=1263234587]
+position = Vector2(-2.2888184e-05, -2.3330138)
+scale = Vector2(0.8, 0.9)
+texture = ExtResource("3_4c57u")
 
 [node name="cell2" type="Sprite2D" parent="Grid/column1" unique_id=1080484898]
 position = Vector2(2.2888184e-05, -3.0517578e-05)
@@ -87,34 +63,10 @@ scale = Vector2(0.95177996, 0.9517801)
 texture = ExtResource("4_lquwl")
 script = ExtResource("5_lquwl")
 
-[node name="Control" type="Control" parent="Grid/column1/cell2" unique_id=1907403127]
-layout_mode = 3
-anchor_left = 0.062000003
-anchor_top = 0.063
-anchor_right = 0.93700004
-anchor_bottom = 0.93700004
-offset_left = -139.86
-offset_top = -140.13998
-offset_right = -139.86002
-offset_bottom = -139.86003
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-metadata/_edit_use_anchors_ = true
-
-[node name="cell_die" type="Label" parent="Grid/column1/cell2/Control" unique_id=1485391402]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -1.7166138e-05
-offset_right = -1.5258789e-05
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 48
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+[node name="cell_die" type="Sprite2D" parent="Grid/column1/cell2" unique_id=1552998218]
+position = Vector2(-3.0517578e-05, -0.00024414063)
+scale = Vector2(0.80000013, 0.9000001)
+texture = ExtResource("3_4c57u")
 
 [node name="cell3" type="Sprite2D" parent="Grid/column1" unique_id=165796971]
 position = Vector2(2.2888184e-05, -333.12302)
@@ -122,34 +74,10 @@ scale = Vector2(0.95177996, 0.9517801)
 texture = ExtResource("4_lquwl")
 script = ExtResource("5_lquwl")
 
-[node name="Control" type="Control" parent="Grid/column1/cell3" unique_id=2001871147]
-layout_mode = 3
-anchor_left = 0.062000003
-anchor_top = 0.063
-anchor_right = 0.93700004
-anchor_bottom = 0.93700004
-offset_left = -139.86
-offset_top = -140.13998
-offset_right = -139.86002
-offset_bottom = -139.86003
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-metadata/_edit_use_anchors_ = true
-
-[node name="cell_die" type="Label" parent="Grid/column1/cell3/Control" unique_id=13746004]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -1.7166138e-05
-offset_right = -1.5258789e-05
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 48
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+[node name="cell_die" type="Sprite2D" parent="Grid/column1/cell3" unique_id=415567805]
+position = Vector2(-3.0517578e-05, -0.09851074)
+scale = Vector2(0.8000002, 0.9000001)
+texture = ExtResource("3_4c57u")
 
 [node name="Control" type="Control" parent="Grid/column1" unique_id=626626769]
 layout_mode = 3
@@ -204,34 +132,10 @@ scale = Vector2(0.95177996, 0.9517801)
 texture = ExtResource("4_lquwl")
 script = ExtResource("5_lquwl")
 
-[node name="Control" type="Control" parent="Grid/column2/cell1" unique_id=775932797]
-layout_mode = 3
-anchor_left = 0.062000003
-anchor_top = 0.063
-anchor_right = 0.93700004
-anchor_bottom = 0.93700004
-offset_left = -139.86
-offset_top = -140.13998
-offset_right = -139.86002
-offset_bottom = -139.86003
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-metadata/_edit_use_anchors_ = true
-
-[node name="cell_die" type="Label" parent="Grid/column2/cell1/Control" unique_id=662426411]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -1.7166138e-05
-offset_right = -1.5258789e-05
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 48
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+[node name="cell_die" type="Sprite2D" parent="Grid/column2/cell1" unique_id=104733502]
+position = Vector2(0, -0.08627319)
+scale = Vector2(0.80000013, 0.90000015)
+texture = ExtResource("3_4c57u")
 
 [node name="cell2" type="Sprite2D" parent="Grid/column2" unique_id=1993492234]
 position = Vector2(2.2888184e-05, -3.0517578e-05)
@@ -239,34 +143,10 @@ scale = Vector2(0.95177996, 0.9517801)
 texture = ExtResource("4_lquwl")
 script = ExtResource("5_lquwl")
 
-[node name="Control" type="Control" parent="Grid/column2/cell2" unique_id=1294882074]
-layout_mode = 3
-anchor_left = 0.062000003
-anchor_top = 0.063
-anchor_right = 0.93700004
-anchor_bottom = 0.93700004
-offset_left = -139.86
-offset_top = -140.13998
-offset_right = -139.86002
-offset_bottom = -139.86003
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-metadata/_edit_use_anchors_ = true
-
-[node name="cell_die" type="Label" parent="Grid/column2/cell2/Control" unique_id=784077942]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -1.7166138e-05
-offset_right = -1.5258789e-05
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 48
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+[node name="cell_die" type="Sprite2D" parent="Grid/column2/cell2" unique_id=652320711]
+position = Vector2(0, -6.1035156e-05)
+scale = Vector2(0.80000013, 0.90000015)
+texture = ExtResource("3_4c57u")
 
 [node name="cell3" type="Sprite2D" parent="Grid/column2" unique_id=212043899]
 position = Vector2(2.2888184e-05, -333.12302)
@@ -274,34 +154,10 @@ scale = Vector2(0.95177996, 0.9517801)
 texture = ExtResource("4_lquwl")
 script = ExtResource("5_lquwl")
 
-[node name="Control" type="Control" parent="Grid/column2/cell3" unique_id=2136516196]
-layout_mode = 3
-anchor_left = 0.062000003
-anchor_top = 0.063
-anchor_right = 0.93700004
-anchor_bottom = 0.93700004
-offset_left = -139.86
-offset_top = -140.13998
-offset_right = -139.86002
-offset_bottom = -139.86003
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-metadata/_edit_use_anchors_ = true
-
-[node name="cell_die" type="Label" parent="Grid/column2/cell3/Control" unique_id=1011943760]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -1.7166138e-05
-offset_right = -1.5258789e-05
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 48
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+[node name="cell_die" type="Sprite2D" parent="Grid/column2/cell3" unique_id=1806629519]
+position = Vector2(0, 0.08569336)
+scale = Vector2(0.80000013, 0.90000015)
+texture = ExtResource("3_4c57u")
 
 [node name="Control" type="Control" parent="Grid/column2" unique_id=1656601492]
 layout_mode = 3
@@ -356,34 +212,10 @@ scale = Vector2(0.95177996, 0.9517801)
 texture = ExtResource("4_lquwl")
 script = ExtResource("5_lquwl")
 
-[node name="Control" type="Control" parent="Grid/column3/cell1" unique_id=749468571]
-layout_mode = 3
-anchor_left = 0.062000003
-anchor_top = 0.063
-anchor_right = 0.93700004
-anchor_bottom = 0.93700004
-offset_left = -139.86
-offset_top = -140.13998
-offset_right = -139.86002
-offset_bottom = -139.86003
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-metadata/_edit_use_anchors_ = true
-
-[node name="cell_die" type="Label" parent="Grid/column3/cell1/Control" unique_id=367567162]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -1.7166138e-05
-offset_right = -1.5258789e-05
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 48
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+[node name="cell_die" type="Sprite2D" parent="Grid/column3/cell1" unique_id=448145374]
+position = Vector2(0, 0.0859375)
+scale = Vector2(0.8000001, 0.9000002)
+texture = ExtResource("3_4c57u")
 
 [node name="cell2" type="Sprite2D" parent="Grid/column3" unique_id=1394904933]
 position = Vector2(2.2888184e-05, -3.0517578e-05)
@@ -391,34 +223,10 @@ scale = Vector2(0.95177996, 0.9517801)
 texture = ExtResource("4_lquwl")
 script = ExtResource("5_lquwl")
 
-[node name="Control" type="Control" parent="Grid/column3/cell2" unique_id=1822240383]
-layout_mode = 3
-anchor_left = 0.062000003
-anchor_top = 0.063
-anchor_right = 0.93700004
-anchor_bottom = 0.93700004
-offset_left = -139.86
-offset_top = -140.13998
-offset_right = -139.86002
-offset_bottom = -139.86003
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-metadata/_edit_use_anchors_ = true
-
-[node name="cell_die" type="Label" parent="Grid/column3/cell2/Control" unique_id=604872516]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -1.7166138e-05
-offset_right = -1.5258789e-05
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 48
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+[node name="cell_die" type="Sprite2D" parent="Grid/column3/cell2" unique_id=429467311]
+position = Vector2(0, 0.08569336)
+scale = Vector2(0.8000001, 0.9000002)
+texture = ExtResource("3_4c57u")
 
 [node name="cell3" type="Sprite2D" parent="Grid/column3" unique_id=300361374]
 position = Vector2(2.2888184e-05, -333.12302)
@@ -426,34 +234,10 @@ scale = Vector2(0.95177996, 0.9517801)
 texture = ExtResource("4_lquwl")
 script = ExtResource("5_lquwl")
 
-[node name="Control" type="Control" parent="Grid/column3/cell3" unique_id=340047671]
-layout_mode = 3
-anchor_left = 0.062000003
-anchor_top = 0.063
-anchor_right = 0.93700004
-anchor_bottom = 0.93700004
-offset_left = -139.86
-offset_top = -140.13998
-offset_right = -139.86002
-offset_bottom = -139.86003
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-metadata/_edit_use_anchors_ = true
-
-[node name="cell_die" type="Label" parent="Grid/column3/cell3/Control" unique_id=1040314893]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -1.7166138e-05
-offset_right = -1.5258789e-05
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 48
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+[node name="cell_die" type="Sprite2D" parent="Grid/column3/cell3" unique_id=1727934518]
+position = Vector2(0, 0.08557129)
+scale = Vector2(0.8000001, 0.9000003)
+texture = ExtResource("3_4c57u")
 
 [node name="Control" type="Control" parent="Grid/column3" unique_id=1458317961]
 layout_mode = 3
@@ -512,34 +296,10 @@ scale = Vector2(0.95177996, 0.9517801)
 texture = ExtResource("4_lquwl")
 script = ExtResource("5_lquwl")
 
-[node name="Control" type="Control" parent="Grid2/column1/cell1" unique_id=372945967]
-layout_mode = 3
-anchor_left = 0.062000003
-anchor_top = 0.063
-anchor_right = 0.93700004
-anchor_bottom = 0.93700004
-offset_left = -139.86
-offset_top = -140.13998
-offset_right = -139.86002
-offset_bottom = -139.86003
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-metadata/_edit_use_anchors_ = true
-
-[node name="cell_die" type="Label" parent="Grid2/column1/cell1/Control" unique_id=1658116047]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -1.7166138e-05
-offset_right = -1.5258789e-05
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 48
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+[node name="cell_die" type="Sprite2D" parent="Grid2/column1/cell1" unique_id=1687960994]
+position = Vector2(-3.0517578e-05, 0.09812927)
+scale = Vector2(0.8000003, 0.9000001)
+texture = ExtResource("3_4c57u")
 
 [node name="cell2" type="Sprite2D" parent="Grid2/column1" unique_id=1894265345]
 position = Vector2(2.2888184e-05, -3.0517578e-05)
@@ -547,34 +307,10 @@ scale = Vector2(0.95177996, 0.9517801)
 texture = ExtResource("4_lquwl")
 script = ExtResource("5_lquwl")
 
-[node name="Control" type="Control" parent="Grid2/column1/cell2" unique_id=309149016]
-layout_mode = 3
-anchor_left = 0.062000003
-anchor_top = 0.063
-anchor_right = 0.93700004
-anchor_bottom = 0.93700004
-offset_left = -139.86
-offset_top = -140.13998
-offset_right = -139.86002
-offset_bottom = -139.86003
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-metadata/_edit_use_anchors_ = true
-
-[node name="cell_die" type="Label" parent="Grid2/column1/cell2/Control" unique_id=854851174]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -1.7166138e-05
-offset_right = -1.5258789e-05
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 48
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+[node name="cell_die" type="Sprite2D" parent="Grid2/column1/cell2" unique_id=2111025068]
+position = Vector2(-3.0517578e-05, 0.098083496)
+scale = Vector2(0.80000037, 0.9000001)
+texture = ExtResource("3_4c57u")
 
 [node name="cell3" type="Sprite2D" parent="Grid2/column1" unique_id=1640147889]
 position = Vector2(2.2888184e-05, -333.12302)
@@ -582,34 +318,10 @@ scale = Vector2(0.95177996, 0.9517801)
 texture = ExtResource("4_lquwl")
 script = ExtResource("5_lquwl")
 
-[node name="Control" type="Control" parent="Grid2/column1/cell3" unique_id=2121852687]
-layout_mode = 3
-anchor_left = 0.062000003
-anchor_top = 0.063
-anchor_right = 0.93700004
-anchor_bottom = 0.93700004
-offset_left = -139.86
-offset_top = -140.13998
-offset_right = -139.86002
-offset_bottom = -139.86003
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-metadata/_edit_use_anchors_ = true
-
-[node name="cell_die" type="Label" parent="Grid2/column1/cell3/Control" unique_id=1767822137]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -1.7166138e-05
-offset_right = -1.5258789e-05
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 48
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+[node name="cell_die" type="Sprite2D" parent="Grid2/column1/cell3" unique_id=23371084]
+position = Vector2(-3.0517578e-05, 0.098098755)
+scale = Vector2(0.8000004, 0.9000001)
+texture = ExtResource("3_4c57u")
 
 [node name="Control" type="Control" parent="Grid2/column1" unique_id=521094467]
 layout_mode = 3
@@ -664,34 +376,10 @@ scale = Vector2(0.95177996, 0.9517801)
 texture = ExtResource("4_lquwl")
 script = ExtResource("5_lquwl")
 
-[node name="Control" type="Control" parent="Grid2/column2/cell1" unique_id=303875992]
-layout_mode = 3
-anchor_left = 0.062000003
-anchor_top = 0.063
-anchor_right = 0.93700004
-anchor_bottom = 0.93700004
-offset_left = -139.86
-offset_top = -140.13998
-offset_right = -139.86002
-offset_bottom = -139.86003
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-metadata/_edit_use_anchors_ = true
-
-[node name="cell_die" type="Label" parent="Grid2/column2/cell1/Control" unique_id=1273205393]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -1.7166138e-05
-offset_right = -1.5258789e-05
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 48
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+[node name="cell_die" type="Sprite2D" parent="Grid2/column2/cell1" unique_id=280074886]
+position = Vector2(0, 0.09814453)
+scale = Vector2(0.80000037, 0.90000015)
+texture = ExtResource("3_4c57u")
 
 [node name="cell2" type="Sprite2D" parent="Grid2/column2" unique_id=2127070984]
 position = Vector2(2.2888184e-05, -3.0517578e-05)
@@ -699,34 +387,10 @@ scale = Vector2(0.95177996, 0.9517801)
 texture = ExtResource("4_lquwl")
 script = ExtResource("5_lquwl")
 
-[node name="Control" type="Control" parent="Grid2/column2/cell2" unique_id=814268742]
-layout_mode = 3
-anchor_left = 0.062000003
-anchor_top = 0.063
-anchor_right = 0.93700004
-anchor_bottom = 0.93700004
-offset_left = -139.86
-offset_top = -140.13998
-offset_right = -139.86002
-offset_bottom = -139.86003
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-metadata/_edit_use_anchors_ = true
-
-[node name="cell_die" type="Label" parent="Grid2/column2/cell2/Control" unique_id=390005280]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -1.7166138e-05
-offset_right = -1.5258789e-05
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 48
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+[node name="cell_die" type="Sprite2D" parent="Grid2/column2/cell2" unique_id=1996402865]
+position = Vector2(0, 0.09814453)
+scale = Vector2(0.80000037, 0.9000002)
+texture = ExtResource("3_4c57u")
 
 [node name="cell3" type="Sprite2D" parent="Grid2/column2" unique_id=53038795]
 position = Vector2(2.2888184e-05, -333.12302)
@@ -734,34 +398,10 @@ scale = Vector2(0.95177996, 0.9517801)
 texture = ExtResource("4_lquwl")
 script = ExtResource("5_lquwl")
 
-[node name="Control" type="Control" parent="Grid2/column2/cell3" unique_id=345956169]
-layout_mode = 3
-anchor_left = 0.062000003
-anchor_top = 0.063
-anchor_right = 0.93700004
-anchor_bottom = 0.93700004
-offset_left = -139.86
-offset_top = -140.13998
-offset_right = -139.86002
-offset_bottom = -139.86003
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-metadata/_edit_use_anchors_ = true
-
-[node name="cell_die" type="Label" parent="Grid2/column2/cell3/Control" unique_id=1218974554]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -1.7166138e-05
-offset_right = -1.5258789e-05
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 48
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+[node name="cell_die" type="Sprite2D" parent="Grid2/column2/cell3" unique_id=345127813]
+position = Vector2(0, 0.09814453)
+scale = Vector2(0.80000037, 0.9000003)
+texture = ExtResource("3_4c57u")
 
 [node name="Control" type="Control" parent="Grid2/column2" unique_id=692613959]
 layout_mode = 3
@@ -816,34 +456,10 @@ scale = Vector2(0.95177996, 0.9517801)
 texture = ExtResource("4_lquwl")
 script = ExtResource("5_lquwl")
 
-[node name="Control" type="Control" parent="Grid2/column3/cell1" unique_id=1667652670]
-layout_mode = 3
-anchor_left = 0.062000003
-anchor_top = 0.063
-anchor_right = 0.93700004
-anchor_bottom = 0.93700004
-offset_left = -139.86
-offset_top = -140.13998
-offset_right = -139.86002
-offset_bottom = -139.86003
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-metadata/_edit_use_anchors_ = true
-
-[node name="cell_die" type="Label" parent="Grid2/column3/cell1/Control" unique_id=1992224941]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -1.7166138e-05
-offset_right = -1.5258789e-05
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 48
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+[node name="cell_die" type="Sprite2D" parent="Grid2/column3/cell1" unique_id=626883119]
+position = Vector2(0, 0.09820557)
+scale = Vector2(0.8000003, 0.9000003)
+texture = ExtResource("3_4c57u")
 
 [node name="cell2" type="Sprite2D" parent="Grid2/column3" unique_id=1932837442]
 position = Vector2(2.2888184e-05, -3.0517578e-05)
@@ -851,34 +467,10 @@ scale = Vector2(0.95177996, 0.9517801)
 texture = ExtResource("4_lquwl")
 script = ExtResource("5_lquwl")
 
-[node name="Control" type="Control" parent="Grid2/column3/cell2" unique_id=824058560]
-layout_mode = 3
-anchor_left = 0.062000003
-anchor_top = 0.063
-anchor_right = 0.93700004
-anchor_bottom = 0.93700004
-offset_left = -139.86
-offset_top = -140.13998
-offset_right = -139.86002
-offset_bottom = -139.86003
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-metadata/_edit_use_anchors_ = true
-
-[node name="cell_die" type="Label" parent="Grid2/column3/cell2/Control" unique_id=1038574645]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -1.7166138e-05
-offset_right = -1.5258789e-05
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 48
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+[node name="cell_die" type="Sprite2D" parent="Grid2/column3/cell2" unique_id=453991559]
+position = Vector2(0, 0.09820557)
+scale = Vector2(0.80000025, 0.9000003)
+texture = ExtResource("3_4c57u")
 
 [node name="cell3" type="Sprite2D" parent="Grid2/column3" unique_id=1454913828]
 position = Vector2(2.2888184e-05, -333.12302)
@@ -886,34 +478,10 @@ scale = Vector2(0.95177996, 0.9517801)
 texture = ExtResource("4_lquwl")
 script = ExtResource("5_lquwl")
 
-[node name="Control" type="Control" parent="Grid2/column3/cell3" unique_id=1806986707]
-layout_mode = 3
-anchor_left = 0.062000003
-anchor_top = 0.063
-anchor_right = 0.93700004
-anchor_bottom = 0.93700004
-offset_left = -139.86
-offset_top = -140.13998
-offset_right = -139.86002
-offset_bottom = -139.86003
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-metadata/_edit_use_anchors_ = true
-
-[node name="cell_die" type="Label" parent="Grid2/column3/cell3/Control" unique_id=1850732256]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -1.7166138e-05
-offset_right = -1.5258789e-05
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 48
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+[node name="cell_die" type="Sprite2D" parent="Grid2/column3/cell3" unique_id=349868091]
+position = Vector2(0, 0.09820557)
+scale = Vector2(0.8000002, 0.9000003)
+texture = ExtResource("3_4c57u")
 
 [node name="Control" type="Control" parent="Grid2/column3" unique_id=916073931]
 layout_mode = 3
