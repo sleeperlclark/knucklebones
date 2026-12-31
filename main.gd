@@ -1,5 +1,13 @@
 extends Node
 var turn = "p1"
+var die_faces = [
+	[1, load("res://die_1.png")],
+	[2, load("res://die_2.png")],
+	[3, load("res://die_3.png")],
+	[4, load("res://die_4.png")],
+	[5, load("res://die_5.png")],
+	[6, load("res://die_6.png")]
+]
 
 func _ready() -> void:
 	roll_dice()

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://cvo1c2u82p7v7" path="res://main.gd" id="1_ig7tw"]
 [ext_resource type="Texture2D" uid="uid://denisjlafkkay" path="res://background.png" id="2_0xm2m"]
 [ext_resource type="Texture2D" uid="uid://dcam5txsqp4r1" path="res://column.png" id="3_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://dfcariyyab7nw" path="res://die_1.png" id="3_4c57u"]
 [ext_resource type="Script" uid="uid://cq2ednosvov5a" path="res://grid.gd" id="3_272bh"]
 [ext_resource type="Script" uid="uid://c676bsp5soxg8" path="res://column.gd" id="4_7mycd"]
 [ext_resource type="Texture2D" uid="uid://beavxprw33da8" path="res://cell.png" id="4_lquwl"]
@@ -18,10 +19,16 @@ script = ExtResource("1_ig7tw")
 
 [node name="background" type="Sprite2D" parent="." unique_id=1453853872]
 position = Vector2(200, 324)
-scale = Vector2(0.4, 0.648)
+scale = Vector2(1, 0.99999994)
 texture = ExtResource("2_0xm2m")
 
+[node name="center_die" type="Sprite2D" parent="background" unique_id=2018932927]
+position = Vector2(0, -1)
+scale = Vector2(0.33999994, 0.36000007)
+texture = ExtResource("3_4c57u")
+
 [node name="Control" type="Control" parent="background" unique_id=934311312]
+visible = false
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -969,6 +976,7 @@ vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="WinBackground" type="Sprite2D" parent="." unique_id=553245649]
+visible = false
 position = Vector2(199.99997, 320)
 scale = Vector2(0.39999998, 0.62222224)
 texture = ExtResource("8_5vw27")
