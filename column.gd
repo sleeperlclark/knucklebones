@@ -24,7 +24,7 @@ func _on_area_2d_input_event(_viewport: Node, event: InputEvent, _shape_idx: int
 	if event.is_action_pressed("left_click") and not is_full:
 		var grid = get_grid()
 		if (grid == "Grid" and $"../..".turn == "p1") or (grid == "Grid2" and $"../..".turn == "p2"):
-			var value = $"../../background/Control/die_result".text
+			var value = str($"../..".result)
 			if $cell1/Control/cell_die.text == "":
 				change_cells(get_node("cell1"), value)
 			elif $cell2/Control/cell_die.text == "":

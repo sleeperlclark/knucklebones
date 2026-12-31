@@ -8,13 +8,14 @@ var die_faces = [
 	[5, load("res://die_5.png")],
 	[6, load("res://die_6.png")]
 ]
+var result
 
 func _ready() -> void:
 	roll_dice()
 
 func roll_dice():
-	var result = randi_range(1, 6)
-	$background/Control/die_result.text = str(result)
+	result = randi_range(1, 6)
+	$background/center_die.texture = die_faces[result-1][1]
 
 func _on_die_placed() -> void:
 	if turn == "p1":
